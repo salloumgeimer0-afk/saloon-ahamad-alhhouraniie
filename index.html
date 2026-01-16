@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="صالون أحمد الحوراني - خبير المظهر في الأردن. احجز موعدك الآن عبر واتساب لأحدث قصات الشعر، العناية باللحية، وتنظيف البشرة. تجربة حلاقة فاخرة بأسعار مميزة.">
+    <meta name="keywords" content="صالون حلاقة, أحمد الحوراني, حلاق رجالي, قص شعر, تنظيف بشرة, خبير مظهر, الأردن, حجز موعد حلاقة">
+    <title>صالون أحمد الحوراني | خبير المظهر</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #D4AF37; --bg: #0f0f0f; --card: #1a1a1a; --text: #fff; }
+        body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding-bottom: 70px; }
+        
+        /* شريط الأخبار */
+        .news-ticker { background-color: var(--gold); color: #000; padding: 8px 0; font-weight: bold; overflow: hidden; white-space: nowrap; }
+        .ticker-content { display: inline-block; animation: scroll 20s linear infinite; }
+        @keyframes scroll { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+        /* الهيدر */
+        header { background: linear-gradient(180deg, #000 0%, #1a1a1a 100%); padding: 40px 20px; text-align: center; border-bottom: 2px solid var(--gold); }
+        h1 { color: var(--gold); font-size: 2.2em; margin: 0; font-weight: 800; }
+        .subtitle { color: #888; margin-top: 5px; letter-spacing: 1px; }
+
+        .container { padding: 20px; max-width: 600px; margin: auto; }
+        h2 { color: var(--gold); text-align: center; border-bottom: 1px solid #333; padding-bottom: 10px; margin-top: 40px; }
+
+        /* الصناديق */
+        .box-style { background: #161616; border: 1px solid var(--gold); border-radius: 12px; padding: 25px; box-shadow: 0 0 15px rgba(212, 175, 55, 0.1); margin-bottom: 20px; }
+        input, select, textarea { width: 100%; padding: 12px; margin-bottom: 15px; background: #222; border: 1px solid #444; color: #fff; border-radius: 6px; font-family: 'Tajawal'; box-sizing: border-box; }
+        input:focus { border-color: var(--gold); outline: none; }
+        
+        .btn-gold { background: var(--gold); color: #000; width: 100%; padding: 15px; border: none; font-weight: bold; border-radius: 6px; font-size: 1.1em; cursor: pointer; margin-top: 10px; transition: 0.3s; }
+        .btn-gold:hover { transform: scale(1.02); }
+
+        /* الشبكة والبطاقات */
+        .grid-container { display: grid; grid-template-columns: 1fr; gap: 20px; }
+        .card { background: var(--card); border-radius: 10px; overflow: hidden; border: 1px solid #333; text-align: center; padding-bottom: 15px; position: relative; }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 15px; }
+        .price { color: var(--gold); font-size: 1.3em; font-weight: bold; margin: 10px 0; }
+        button.buy-btn { background-color: transparent; color: var(--gold); border: 1px solid var(--gold); padding: 8px 20px; cursor: pointer; border-radius: 4px; transition: 0.3s; width: 80%; }
+        button.buy-btn:hover { background: var(--gold); color: #000; }
+
+        /* التقييم */
+        .star-rating { direction: ltr; display: inline-block; font-size: 0; margin-bottom: 15px; }
+        .star-rating input { display: none; }
+        .star-rating label { font-size: 35px; color: #444; cursor: pointer; padding: 0 5px; transition: color 0.2s; }
+        .star-rating input:checked ~ label, .star-rating label:hover, .star-rating label:hover ~ label { color: var(--gold); }
+
+        /* الخريطة */
+        .map-container iframe { width: 100%; height: 300px; border: 0; border-radius: 10px; filter: grayscale(100%) invert(92%) contrast(83%); }
+        .map-link-btn { display: block; text-align: center; color: var(--gold); text-decoration: none; margin-top: 10px; border: 1px solid var(--gold); padding: 10px; border-radius: 5px; }
+
+        /* السوشيال */
+        .social-icons { display: flex; justify-content: center; gap: 15px; margin-top: 20px; }
+        .social-btn { background: #222; color: #fff; padding: 10px 20px; border-radius: 5px; text-decoration: none; border: 1px solid #444; transition: 0.3s; }
+
+        /* ساعات العمل */
+        .hours-table { width: 100%; border-collapse: collapse; margin-top: 10px; color: #ccc; }
+        .hours-table td { padding: 8px; border-bottom: 1px solid #333; }
+
+        /* الكتالوج */
+        .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 20px;}
+        .gallery img { width: 100%; height: 100px; object-fit: cover; border-radius: 4px; }
+        
+        footer { text-align: center; margin-top: 40px; color: #666; font-size: 0.8em; }
+    </style>
+</head>
+<body>
+
+    <div class="news-ticker">
+        <div class="ticker-content">
+            🎉 عرض خاص: باقة العريس VIP شاملة كل الخدمات بـ 30 دينار فقط! | 💈 وصل حديثاً: مجموعة زيوت اللحية الأصلية | ✂️ احجز موعدك الآن وتجنب الانتظار
+        </div>
+    </div>
+
+    <header>
+        <h1>صالون أحمد الحوراني</h1>
+        <div class="subtitle">Expert of Appearance | خبير المظهر</div>
+    </header>
+
+    <div class="container">
+
+        <h2>حجز موعد فوري</h2>
+        <div class="box-style">
+            <label>الاسم:</label>
+            <input type="text" id="c_name" placeholder="اسمك الكريم">
+            <label>تاريخ الحجز:</label>
+            <input type="date" id="c_date">
+            <button class="btn-gold" onclick="sendBooking()">احجز الآن عبر واتساب</button>
+        </div>
+
+        <h2>الخدمات والأسعار</h2>
+        <div class="grid-container" id="services-container"></div>
+
+        <h2>منتجات الصالون للبيع</h2>
+        <div class="grid-container" id="products-container"></div>
+
+        <h2>معلومات الصالون</h2>
+        <div class="box-style">
+            <h3 style="color:var(--gold); margin-top:0;">🕒 ساعات الدوام</h3>
+            <table class="hours-table">
+                <tr><td>يومياً</td><td>11:30 ص - 12:00 ص (منتصف الليل)</td></tr>
+            </table>
+
+            <h3 style="color:var(--gold); margin-top:20px;">📍 موقعنا</h3>
+            <div class="map-container">
+                <iframe src="https://maps.google.com/maps?q=صالون+احمد+الحوراني+عمان&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+                <a href="https://maps.google.com/?q=صالون+احمد+الحوراني+عمان" target="_blank" class="map-link-btn">
+                    📍 افتح الموقع على تطبيق Google Maps
+                </a>
+            </div>
+
+            <div class="social-icons">
+                <a href="#" class="social-btn">Instagram</a>
+                <a href="#" class="social-btn">TikTok</a>
+                <a href="#" class="social-btn">Facebook</a>
+            </div>
+        </div>
+
+        <h2>قيّم تجربتك</h2>
+        <div class="box-style" style="text-align: center;">
+            <div class="star-rating">
+                <input type="radio" id="star5" name="rating" value="5" onclick="setRate(5)"><label for="star5">★</label>
+                <input type="radio" id="star4" name="rating" value="4" onclick="setRate(4)"><label for="star4">★</label>
+                <input type="radio" id="star3" name="rating" value="3" onclick="setRate(3)"><label for="star3">★</label>
+                <input type="radio" id="star2" name="rating" value="2" onclick="setRate(2)"><label for="star2">★</label>
+                <input type="radio" id="star1" name="rating" value="1" onclick="setRate(1)"><label for="star1">★</label>
+            </div>
+            <textarea id="rate_comment" rows="2" placeholder="اكتب ملاحظة..."></textarea>
+            <button class="btn-gold" onclick="sendRating()">إرسال التقييم ⭐</button>
+        </div>
+
+        <h2>كتالوج القصات</h2>
+        <div class="gallery" id="gallery"></div>
+
+    </div>
+
+    <footer>
+        <p>إدارة: خبير المظهر أحمد الحوراني</p>
+        <p>هاتف: 0798518002</p>
+        <p>© 2026 جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script>
+        // === البيانات ===
+        const servicesData = [
+            { name: "قص شعر + دقن", price: "6.00", desc: "قصة احترافية مع تحديد وتدريج" },
+            { name: "تنظيف بشرة", price: "10.00", desc: "بخار، سنفرة، قناع الفحم، ترطيب" },
+            { name: "استشوار وتصفيف", price: "2.00", desc: "تثبيت قوي ومظهر طبيعي" },
+        ];
+
+        const productsData = [
+            { name: "واكس شعر قوي", price: "5.00", img: "https://via.placeholder.com/300?text=Wax" },
+            { name: "زيت لحية (ROOT)", price: "8.00", img: "https://via.placeholder.com/300?text=ROOT+Oil" },
+            { name: "كريم شعر", price: "4.00", img: "https://via.placeholder.com/300?text=Cream" },
+        ];
+
+        const myPhone = "962798518002"; 
+
+        // === التعبئة ===
+        const servicesContainer = document.getElementById('services-container');
+        servicesData.forEach(s => {
+            servicesContainer.innerHTML += `<div class="card"><div class="card-content"><h3>${s.name}</h3><p style="color:#aaa;font-size:0.9em">${s.desc}</p><div class="price">${s.price} دينار</div></div></div>`;
+        });
+
+        const productsContainer = document.getElementById('products-container');
+        productsData.forEach(p => {
+            productsContainer.innerHTML += `<div class="card"><img src="${p.img}" alt="${p.name}"><div class="card-content"><h3>${p.name}</h3><div class="price">${p.price} دينار</div><button class="buy-btn" onclick="buyProduct('${p.name}', '${p.price}')">شراء عبر واتساب</button></div></div>`;
+        });
+
+        // === الوظائف ===
+        function sendBooking() {
+            var name = document.getElementById('c_name').value;
+            var date = document.getElementById('c_date').value;
+            if(!name || !date) { alert("الرجاء تعبئة البيانات"); return; }
+            window.open(`https://wa.me/${myPhone}?text=مرحباً خبير المظهر أحمد، حجز موعد:%0a👤 الاسم: ${name}%0a📅 التاريخ: ${date}`, '_blank');
+        }
+
+        function buyProduct(n, p) {
+            window.open(`https://wa.me/${myPhone}?text=مرحباً خبير المظهر أحمد، شراء منتج:%0a🛍️ ${n}%0a💰 السعر: ${p}`, '_blank');
+        }
+
+        let currentRate = 0;
+        function setRate(v) { currentRate = v; }
+        function sendRating() {
+            if(currentRate===0) return alert("اختر النجوم أولاً");
+            var c = document.getElementById('rate_comment').value;
+            window.open(`https://wa.me/${myPhone}?text=مرحباً خبير المظهر أحمد، تقييم جديد:%0a${currentRate}/5 ⭐%0a${c}`, '_blank');
+        }
+
+        const gallery = document.getElementById('gallery');
+        for (let i = 1; i <= 30; i++) {
+            let img = document.createElement('img');
+            img.src = `https://via.placeholder.com/150?text=Cut+${i}`;
+            gallery.appendChild(img);
+        }
+
+        // === تحسين: منع حجز تاريخ قديم ===
+        window.onload = function() {
+            var today = new Date().toISOString().split('T')[0];
+            document.getElementById("c_date").setAttribute('min', today);
+        }
+    </script>
+</body>
+</html>
